@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EAF2F8">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SISTEMA DE PERMISOS ESCOLARES"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#154360"
+        android:padding="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.2"
+            android:background="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginBottom="6dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="6dp">
+
+                    <EditText
+                        android:id="@+id/entry_matricula"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Matrícula"
+                        android:inputType="text" />
+
+                    <Button
+                        android:id="@+id/btn_buscar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="BUSCAR"
+                        android:backgroundTint="#2980B9"
+                        android:textColor="#FFFFFF" />
+                </LinearLayout>
+
+                <EditText android:id="@+id/entry_nombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre" android:focusable="false" android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/entry_carrera" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Carrera" android:focusable="false" android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/entry_semestre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Semestre" android:focusable="false" android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/entry_grupo" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Grupo" android:focusable="false" android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/entry_salida" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Hora salida" android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/entry_regreso" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Hora regreso" android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/txt_motivo" android:layout_width="match_parent" android:layout_height="65dp" android:hint="Motivo" android:gravity="top" android:inputType="textMultiLine"/>
+            </LinearLayout>
+        </ScrollView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Historial de Permisos Registrados:"
+            android:textStyle="bold"
+            android:textColor="#154360"
+            android:layout_marginBottom="2dp"/>
+
+        <ListView
+            android:id="@+id/lista_permisos"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.8"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="6dp" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="3">
+
+            <Button
+                android:id="@+id/btn_guardar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="GENERAR PERMISO"
+                android:backgroundTint="#1ABC9C"
+                android:layout_margin="2dp" />
+
+            <Button
+                android:id="@+id/btn_eliminar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="ELIMINAR PERMISO"
+                android:backgroundTint="#E74C3C"
+                android:layout_margin="2dp" />
+
+            <Button
+                android:id="@+id/btn_registrar_alumno"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="DAR DE ALTA ALUMNO"
+                android:backgroundTint="#F39C12"
+                android:layout_margin="2dp" />
+
+            <Button
+                android:id="@+id/btn_ver_alumnos"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="VER ALUMNOS"
+                android:backgroundTint="#3498DB"
+                android:layout_margin="2dp" />
+
+            <Button
+                android:id="@+id/btn_ver_usuarios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_columnSpan="2"
+                android:text="VER USUARIOS"
+                android:backgroundTint="#9B59B6"
+                android:layout_margin="2dp" />
+        </GridLayout>
+    </LinearLayout>
+</LinearLayout>
